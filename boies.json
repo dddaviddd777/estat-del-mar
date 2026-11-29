@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-11-29T11:05:49.221Z",
+ "actualitzat": "2026-11-29T12:01:57.139Z",
  "boies": {
   "begur": {
    "nom": "Cap de Begur",
@@ -13,7 +13,7 @@
    "sst": 16.6,
    "m": {
     "main": 0.52,
-    "ecmwf": 0.56,
+    "ecmwf": 0.54,
     "gfs": 0.42,
     "dwd": 0.5
    }
