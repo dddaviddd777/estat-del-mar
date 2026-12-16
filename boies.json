@@ -1,21 +1,21 @@
 {
- "actualitzat": "2026-12-16T13:30:57.367Z",
+ "actualitzat": "2026-12-16T22:14:10.359Z",
  "boies": {
   "begur": {
    "nom": "Cap de Begur",
    "font": "Puertos del Estado",
-   "lat": 41.9012,
-   "lon": 3.6458,
-   "t": 1797426000,
-   "hs": 0.82,
-   "dir": 221,
-   "tp": 4.5,
-   "sst": 15.8,
+   "lat": 41.8998,
+   "lon": 3.6472,
+   "t": 1797458400,
+   "hs": 1.29,
+   "dir": 201,
+   "tp": 5.1,
+   "sst": 15.7,
    "m": {
-    "main": 0.74,
-    "ecmwf": 0.84,
-    "gfs": 0.9,
-    "dwd": 0.64
+    "main": 0.96,
+    "ecmwf": 1.1,
+    "gfs": 1.38,
+    "dwd": 1.22
    }
   },
   "creus": {
