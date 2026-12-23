@@ -807,3 +807,17 @@
 {"boia":"creus","t":1798016400,"hs":2.53,"dir":336,"tp":3.4,"sst":14.7,"m":{"main":1.8,"ecmwf":2.28,"gfs":2.04,"dwd":3.22},"msst":15.2,"m24":{"main":1.88,"ecmwf":2.56,"gfs":2.16,"dwd":3.28}}
 {"boia":"tordera","t":1798016400,"hs":0.76,"dir":136,"tp":3,"sst":15,"m":{"main":0.78,"ecmwf":0.78,"gfs":1.12,"dwd":0.86},"msst":15.4,"m24":{"main":0.8,"ecmwf":0.86,"gfs":1.14,"dwd":0.88}}
 {"boia":"begur","t":1798020000,"hs":3.52,"dir":350,"tp":8.2,"sst":14.4,"m":{"main":3.18,"ecmwf":3.42,"gfs":3.2,"dwd":4.48},"msst":15,"m24":null}
+{"boia":"tordera","t":1798020000,"hs":0.8,"dir":146,"tp":3,"sst":15,"m":{"main":0.72,"ecmwf":0.76,"gfs":1.02,"dwd":0.82},"msst":15.4,"m24":null}
+{"boia":"creus","t":1798023600,"hs":2.35,"dir":337,"tp":3.4,"sst":14.8,"m":{"main":1.68,"ecmwf":2.22,"gfs":1.94,"dwd":3.22},"msst":15.2,"m24":null}
+{"boia":"tordera","t":1798023600,"hs":0.83,"dir":157,"tp":3.4,"sst":15.2,"m":{"main":0.68,"ecmwf":0.72,"gfs":0.98,"dwd":0.78},"msst":15.4,"m24":null}
+{"boia":"creus","t":1798027200,"hs":2.43,"dir":331,"tp":3.4,"sst":14.8,"m":{"main":1.66,"ecmwf":2.14,"gfs":1.92,"dwd":3.24},"msst":15.2,"m24":null}
+{"boia":"tordera","t":1798027200,"hs":0.85,"dir":146,"tp":3.5,"sst":15.2,"m":{"main":0.64,"ecmwf":0.7,"gfs":0.92,"dwd":0.72},"msst":15.4,"m24":null}
+{"boia":"creus","t":1798030800,"hs":2.45,"dir":340,"tp":3.5,"sst":14.8,"m":{"main":1.68,"ecmwf":2.1,"gfs":1.9,"dwd":3.18},"msst":15.2,"m24":null}
+{"boia":"tordera","t":1798030800,"hs":0.89,"dir":135,"tp":3.3,"sst":15.2,"m":{"main":0.62,"ecmwf":0.66,"gfs":0.86,"dwd":0.7},"msst":15.4,"m24":null}
+{"boia":"creus","t":1798034400,"hs":2.42,"dir":337,"tp":3.5,"sst":14.8,"m":{"main":1.72,"ecmwf":2.2,"gfs":1.94,"dwd":3.18},"msst":15.2,"m24":null}
+{"boia":"tordera","t":1798034400,"hs":0.97,"dir":138,"tp":3.3,"sst":15.2,"m":{"main":0.58,"ecmwf":0.64,"gfs":0.82,"dwd":0.68},"msst":15.4,"m24":null}
+{"boia":"creus","t":1798038000,"hs":2.14,"dir":332,"tp":3.4,"sst":14.7,"m":{"main":1.74,"ecmwf":2.2,"gfs":1.92,"dwd":3.22},"msst":15.2,"m24":null}
+{"boia":"tordera","t":1798038000,"hs":0.96,"dir":154,"tp":3.3,"sst":15.3,"m":{"main":0.56,"ecmwf":0.62,"gfs":0.78,"dwd":0.66},"msst":15.4,"m24":null}
+{"boia":"creus","t":1798041600,"hs":2.23,"dir":336,"tp":3.5,"sst":14.7,"m":{"main":1.7,"ecmwf":2.18,"gfs":1.88,"dwd":3.2},"msst":15.2,"m24":{"main":1.9,"ecmwf":2.42,"gfs":1.88,"dwd":3.3}}
+{"boia":"tordera","t":1798041600,"hs":0.96,"dir":135,"tp":3.4,"sst":15.3,"m":{"main":0.54,"ecmwf":0.62,"gfs":0.76,"dwd":0.64},"msst":15.4,"m24":{"main":0.62,"ecmwf":0.64,"gfs":0.8,"dwd":0.68}}
+{"boia":"begur","t":1798045200,"hs":3.52,"dir":346,"tp":7.6,"sst":14.4,"m":{"main":2.84,"ecmwf":3.3,"gfs":3.22,"dwd":4.56},"msst":15,"m24":null}
