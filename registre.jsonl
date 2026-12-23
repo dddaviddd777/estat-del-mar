@@ -782,3 +782,14 @@
 {"boia":"creus","t":1797969600,"hs":2.64,"dir":323,"tp":3.7,"sst":15,"m":{"main":2.22,"ecmwf":2.56,"gfs":2.48,"dwd":3.58},"msst":15.4,"m24":null}
 {"boia":"tordera","t":1797969600,"hs":0.9,"dir":159,"tp":3.2,"sst":15.1,"m":{"main":0.88,"ecmwf":0.9,"gfs":1.54,"dwd":1.02},"msst":15.4,"m24":null}
 {"boia":"begur","t":1797973200,"hs":3.63,"dir":348,"tp":8,"sst":14.3,"m":{"main":3.84,"ecmwf":3.96,"gfs":3.44,"dwd":5.32},"msst":15.1,"m24":null}
+{"boia":"creus","t":1797973200,"hs":2.7,"dir":330,"tp":3.7,"sst":15,"m":{"main":2.12,"ecmwf":2.62,"gfs":2.42,"dwd":3.68},"msst":15.4,"m24":null}
+{"boia":"tordera","t":1797973200,"hs":0.79,"dir":133,"tp":3.1,"sst":15.1,"m":{"main":1.02,"ecmwf":0.88,"gfs":1.38,"dwd":1.04},"msst":15.4,"m24":null}
+{"boia":"creus","t":1797976800,"hs":2.96,"dir":328,"tp":3.8,"sst":15,"m":{"main":2.14,"ecmwf":2.56,"gfs":2.48,"dwd":3.66},"msst":15.3,"m24":null}
+{"boia":"tordera","t":1797976800,"hs":0.86,"dir":124,"tp":3,"sst":15.1,"m":{"main":0.98,"ecmwf":0.82,"gfs":1.32,"dwd":1.06},"msst":15.4,"m24":null}
+{"boia":"creus","t":1797980400,"hs":2.87,"dir":330,"tp":3.7,"sst":15,"m":{"main":2.14,"ecmwf":2.54,"gfs":2.52,"dwd":3.72},"msst":15.3,"m24":null}
+{"boia":"tordera","t":1797980400,"hs":0.73,"dir":115,"tp":3.4,"sst":15.1,"m":{"main":0.94,"ecmwf":0.78,"gfs":1.4,"dwd":1.1},"msst":15.4,"m24":null}
+{"boia":"creus","t":1797984000,"hs":3.02,"dir":331,"tp":3.8,"sst":14.9,"m":{"main":2.16,"ecmwf":2.6,"gfs":2.54,"dwd":3.76},"msst":15.3,"m24":null}
+{"boia":"tordera","t":1797984000,"hs":0.79,"dir":111,"tp":3.3,"sst":15.1,"m":{"main":0.9,"ecmwf":0.78,"gfs":1.48,"dwd":1.08},"msst":15.4,"m24":null}
+{"boia":"creus","t":1797987600,"hs":3.07,"dir":334,"tp":3.7,"sst":14.9,"m":{"main":2.14,"ecmwf":2.68,"gfs":2.54,"dwd":3.8},"msst":15.3,"m24":{"main":2.2,"ecmwf":2.64,"gfs":2.54,"dwd":4}}
+{"boia":"tordera","t":1797987600,"hs":0.85,"dir":107,"tp":3.5,"sst":15.1,"m":{"main":0.88,"ecmwf":0.78,"gfs":1.52,"dwd":1.02},"msst":15.4,"m24":{"main":0.96,"ecmwf":0.86,"gfs":1.64,"dwd":1.08}}
+{"boia":"begur","t":1797991200,"hs":3.87,"dir":351,"tp":8.6,"sst":14.3,"m":{"main":3.72,"ecmwf":4.12,"gfs":3.38,"dwd":5.48},"msst":15.1,"m24":null}
