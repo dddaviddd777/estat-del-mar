@@ -29,7 +29,7 @@ function show(kind) {
   const text = kind === 'ios'
     ? `Toca ${SHARE_ICO} <b>Comparteix</b> i després <b>Afegeix a la pantalla d'inici</b>.`
     : "S'obre com una app, a pantalla completa i més ràpid, i funciona sense connexió amb l'última previsió.";
-  el.innerHTML = `<img src="icons/icon-192.png" alt="" width="40" height="40">
+  el.innerHTML = `<img src="icons/icon-192.png?v=2" alt="" width="40" height="40">
     <div class="it-txt"><b>Instal·la Estat del Mar al mòbil</b><span>${text}</span></div>
     <div class="it-btns">${kind === 'ios' ? '' : '<button type="button" class="it-go">Instal·la</button>'}<button type="button" class="it-no">${kind === 'ios' ? "D'acord" : 'Ara no'}</button></div>`;
   el.querySelector('.it-no').onclick = () => close(true);

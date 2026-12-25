@@ -34,10 +34,8 @@ function png(size, rgba) {
   ]);
 }
 
-// Logo «Ona i vent» (proposta A, triada per l'usuari el 25/11/2026: sense sol, colors del mar, minimalista): fons blau
-// marí, una ratxa de vent que s'enrotlla i una línia curta a sota, i dues ones (blanca i blava). Coordenades 0..100,
-// com l'SVG de la proposta; cada traç és una polilínia amb gruix (extrems arrodonits).
-const BG = [15, 53, 86];
+// Nedador, onades i vent. Coordenades de 0 a 100.
+const BG = [2, 45, 76];
 const cubic = (p0, p1, p2, p3, n = 24) => Array.from({ length: n + 1 }, (_, i) => {
   const t = i / n, s = 1 - t;
   return [0, 1].map((k) => s * s * s * p0[k] + 3 * s * s * t * p1[k] + 3 * s * t * t * p2[k] + t * t * t * p3[k]);
@@ -46,23 +44,22 @@ const arc = (cx, cy, r, a0, a1, n = 48) => Array.from({ length: n + 1 }, (_, i) 
   const a = ((a0 + (a1 - a0) * i / n) * Math.PI) / 180;
   return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
 });
-// Ona: quatre corbes de 18 unitats d'ample i 9 d'alt (com «c9 0 11-9 18-9 s9 9 18 9…»).
-function wave(x0, y0) {
-  const pts = [];
-  for (let k = 0; k < 4; k++) {
-    const x = x0 + 18 * k, up = k % 2 === 0;
-    const a = [x, up ? y0 : y0 - 9], b = [x + 18, up ? y0 - 9 : y0];
-    const seg = up ? cubic(a, [x + 9, y0], [x + 11, y0 - 9], b) : cubic(a, [x + 7, y0 - 9], [x + 9, y0], b);
-    pts.push(...(k ? seg.slice(1) : seg));
-  }
-  return pts;
+function wave(y) {
+  return [
+    ...cubic([11, y], [26, y + 7], [36, y - 5.2], [50, y - 5.2]),
+    ...cubic([50, y - 5.2], [64, y - 5.2], [74, y + 7], [89, y]).slice(1),
+  ];
 }
+const WIND = [134, 219, 255], WHITE = [255, 255, 255];
 const STROKES = [
-  // Ratxa: recta i, al final, un rínxol de 270° (cercle de radi 8 centrat a 58,23).
-  { pts: [[20, 31], [58, 31], ...arc(58, 23, 8, 90, -180).slice(1)], w: 5, col: [159, 216, 245] },
-  { pts: [[20, 43], [42, 43]], w: 5, col: [159, 216, 245] },
-  { pts: wave(14, 64), w: 7, col: [255, 255, 255] },
-  { pts: wave(14, 80), w: 7, col: [47, 155, 224] },
+  { pts: [[49, 21], ...arc(79, 15.3, 5.7, 90, -180)], w: 2.7, col: WIND },
+  { pts: [[49, 27], [64, 27]], w: 2.7, col: WIND },
+  // Braç, espatlla i cap.
+  { pts: [[18.8, 44.6], ...cubic([35, 36.8], [38, 35.4], [39.5, 36.3], [41, 38.2], 8), [61.5, 63.5]], w: 10, col: WHITE },
+  { pts: [[33, 65.8], [55, 55.8], [62, 62]], w: 5.5, col: WHITE },
+  { pts: [[69, 48.5], [69, 48.5]], w: 17.5, col: WHITE },
+  { pts: wave(67.5), w: 7.5, col: [0, 237, 218] },
+  { pts: wave(77.2), w: 7.3, col: [13, 165, 246] },
 ].map((s) => ({ ...s, box: [Math.min(...s.pts.map((p) => p[0])) - s.w, Math.min(...s.pts.map((p) => p[1])) - s.w,
   Math.max(...s.pts.map((p) => p[0])) + s.w, Math.max(...s.pts.map((p) => p[1])) + s.w] }));
 function near(s, u, v) {
@@ -79,7 +76,7 @@ function near(s, u, v) {
 // Escena en coordenades 0..1. Retorna [r,g,b,a] per a un punt. `scale` encongeix el dibuix (icones «maskable»).
 function scene(x, y, { rounded, scale }) {
   if (rounded) {
-    const r = 0.22, cx = Math.min(Math.max(x, r), 1 - r), cy = Math.min(Math.max(y, r), 1 - r);
+    const r = 0.20, cx = Math.min(Math.max(x, r), 1 - r), cy = Math.min(Math.max(y, r), 1 - r);
     if ((x - cx) ** 2 + (y - cy) ** 2 > r * r) return [0, 0, 0, 0];
   }
   const u = ((x - 0.5) / scale + 0.5) * 100, v = ((y - 0.5) / scale + 0.5) * 100;
@@ -105,8 +102,8 @@ function render(size, opts) {
 
 const out = path.join(__dirname, '..', 'icons');
 fs.mkdirSync(out, { recursive: true });
-fs.writeFileSync(path.join(out, 'icon-192.png'), render(192, { rounded: true, scale: 0.95 }));
-fs.writeFileSync(path.join(out, 'icon-512.png'), render(512, { rounded: true, scale: 0.95 }));
+fs.writeFileSync(path.join(out, 'icon-192.png'), render(192, { rounded: true, scale: 1 }));
+fs.writeFileSync(path.join(out, 'icon-512.png'), render(512, { rounded: true, scale: 1 }));
 fs.writeFileSync(path.join(out, 'icon-maskable-512.png'), render(512, { rounded: false, scale: 0.72 }));
 fs.writeFileSync(path.join(out, 'apple-touch-icon.png'), render(180, { rounded: false, scale: 0.85 }));
 console.log('Icones generades a', out);
