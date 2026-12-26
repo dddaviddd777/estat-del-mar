@@ -959,3 +959,14 @@
 {"boia":"creus","t":1798286400,"hs":0.99,"dir":18,"tp":3,"sst":14.5,"m":{"main":0.78,"ecmwf":0.94,"gfs":0.94,"dwd":0.98},"msst":14.7,"m24":null}
 {"boia":"tordera","t":1798286400,"hs":1.07,"dir":85,"tp":3,"sst":15.1,"m":{"main":0.66,"ecmwf":0.68,"gfs":1.02,"dwd":0.66},"msst":15.4,"m24":null}
 {"boia":"begur","t":1798290000,"hs":1.05,"dir":27,"tp":5.5,"sst":14.7,"m":{"main":1.06,"ecmwf":0.92,"gfs":0.92,"dwd":0.98},"msst":14.6,"m24":{"main":0.96,"ecmwf":0.92,"gfs":0.76,"dwd":0.96}}
+{"boia":"creus","t":1798290000,"hs":0.93,"dir":19,"tp":3,"sst":14.3,"m":{"main":0.7,"ecmwf":0.84,"gfs":0.84,"dwd":0.84},"msst":14.7,"m24":{"main":0.7,"ecmwf":0.84,"gfs":0.64,"dwd":0.88}}
+{"boia":"tordera","t":1798290000,"hs":1.09,"dir":80,"tp":3,"sst":15.1,"m":{"main":0.64,"ecmwf":0.68,"gfs":0.94,"dwd":0.68},"msst":15.4,"m24":{"main":0.46,"ecmwf":0.56,"gfs":0.78,"dwd":0.48}}
+{"boia":"creus","t":1798293600,"hs":0.75,"dir":15,"tp":2.8,"sst":14.4,"m":{"main":0.64,"ecmwf":0.76,"gfs":0.76,"dwd":0.74},"msst":14.7,"m24":null}
+{"boia":"tordera","t":1798293600,"hs":1.14,"dir":82,"tp":3.1,"sst":15.1,"m":{"main":0.64,"ecmwf":0.66,"gfs":0.86,"dwd":0.66},"msst":15.4,"m24":null}
+{"boia":"creus","t":1798297200,"hs":0.69,"dir":14,"tp":2.8,"sst":14.5,"m":{"main":0.56,"ecmwf":0.7,"gfs":0.68,"dwd":0.66},"msst":14.7,"m24":null}
+{"boia":"tordera","t":1798297200,"hs":1.01,"dir":80,"tp":3,"sst":15.1,"m":{"main":0.62,"ecmwf":0.6,"gfs":0.78,"dwd":0.62},"msst":15.4,"m24":null}
+{"boia":"creus","t":1798300800,"hs":0.62,"dir":36,"tp":2.8,"sst":14.5,"m":{"main":0.52,"ecmwf":0.64,"gfs":0.62,"dwd":0.58},"msst":14.7,"m24":null}
+{"boia":"tordera","t":1798300800,"hs":0.89,"dir":83,"tp":2.9,"sst":15.1,"m":{"main":0.58,"ecmwf":0.56,"gfs":0.74,"dwd":0.56},"msst":15.3,"m24":null}
+{"boia":"creus","t":1798304400,"hs":0.61,"dir":40,"tp":2.8,"sst":14.5,"m":{"main":0.46,"ecmwf":0.6,"gfs":0.58,"dwd":0.56},"msst":14.7,"m24":null}
+{"boia":"tordera","t":1798304400,"hs":0.77,"dir":85,"tp":2.8,"sst":15.1,"m":{"main":0.52,"ecmwf":0.52,"gfs":0.68,"dwd":0.52},"msst":15.3,"m24":null}
+{"boia":"begur","t":1798308000,"hs":0.7,"dir":49,"tp":4.9,"sst":14.6,"m":{"main":0.64,"ecmwf":0.58,"gfs":0.62,"dwd":0.58},"msst":14.6,"m24":null}
