@@ -1001,3 +1001,4 @@
 {"boia":"creus","t":1798354800,"hs":1.59,"dir":334,"tp":3.2,"sst":14.4,"m":{"main":1.16,"ecmwf":1.76,"gfs":1.26,"dwd":2.66},"msst":14.7,"m24":null}
 {"boia":"tordera","t":1798354800,"hs":0.57,"dir":103,"tp":2.6,"sst":15.2,"m":{"main":0.34,"ecmwf":0.38,"gfs":0.56,"dwd":0.54},"msst":15.3,"m24":null}
 {"boia":"begur","t":1798358400,"hs":2.23,"dir":344,"tp":7,"sst":14.3,"m":{"main":1.4,"ecmwf":2,"gfs":2.2,"dwd":3.08},"msst":14.7,"m24":null}
+{"boia":"begur","t":1798387200,"hs":3.52,"dir":355,"tp":8,"sst":14.5,"m":{"main":2.5,"ecmwf":3.12,"gfs":3.54,"dwd":4.82},"msst":14.7,"m24":null}
