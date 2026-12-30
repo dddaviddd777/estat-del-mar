@@ -1088,3 +1088,14 @@
 {"boia":"creus","t":1798570800,"hs":1.17,"dir":341,"tp":3,"sst":14.5,"m":{"main":0.82,"ecmwf":1.02,"gfs":0.76,"dwd":0.98},"msst":14.6,"m24":null}
 {"boia":"tordera","t":1798570800,"hs":0.62,"dir":74,"tp":2.9,"sst":15.1,"m":{"main":0.3,"ecmwf":0.36,"gfs":0.56,"dwd":0.34},"msst":15.3,"m24":null}
 {"boia":"begur","t":1798574400,"hs":1.64,"dir":351,"tp":6.5,"sst":14.5,"m":{"main":1.24,"ecmwf":1.34,"gfs":1.38,"dwd":1.4},"msst":14.4,"m24":{"main":1.14,"ecmwf":1.22,"gfs":1.16,"dwd":1.24}}
+{"boia":"creus","t":1798574400,"hs":0.95,"dir":339,"tp":2.9,"sst":14.5,"m":{"main":0.76,"ecmwf":0.96,"gfs":0.68,"dwd":0.86},"msst":14.6,"m24":null}
+{"boia":"tordera","t":1798574400,"hs":0.61,"dir":84,"tp":2.9,"sst":15.1,"m":{"main":0.3,"ecmwf":0.34,"gfs":0.52,"dwd":0.34},"msst":15.3,"m24":null}
+{"boia":"creus","t":1798578000,"hs":0.93,"dir":340,"tp":2.9,"sst":14.5,"m":{"main":0.7,"ecmwf":0.86,"gfs":0.58,"dwd":0.76},"msst":14.6,"m24":null}
+{"boia":"tordera","t":1798578000,"hs":0.57,"dir":102,"tp":3,"sst":15.1,"m":{"main":0.3,"ecmwf":0.32,"gfs":0.5,"dwd":0.32},"msst":15.3,"m24":null}
+{"boia":"creus","t":1798581600,"hs":0.81,"dir":344,"tp":2.8,"sst":14.5,"m":{"main":0.62,"ecmwf":0.74,"gfs":0.5,"dwd":0.66},"msst":14.6,"m24":null}
+{"boia":"tordera","t":1798581600,"hs":0.6,"dir":96,"tp":3.1,"sst":15.1,"m":{"main":0.28,"ecmwf":0.3,"gfs":0.48,"dwd":0.3},"msst":15.3,"m24":null}
+{"boia":"creus","t":1798585200,"hs":0.76,"dir":347,"tp":2.8,"sst":14.5,"m":{"main":0.54,"ecmwf":0.64,"gfs":0.42,"dwd":0.56},"msst":14.6,"m24":null}
+{"boia":"tordera","t":1798585200,"hs":0.57,"dir":107,"tp":3.1,"sst":15.1,"m":{"main":0.28,"ecmwf":0.3,"gfs":0.46,"dwd":0.3},"msst":15.3,"m24":null}
+{"boia":"creus","t":1798588800,"hs":0.63,"dir":349,"tp":2.8,"sst":14.5,"m":{"main":0.46,"ecmwf":0.54,"gfs":0.38,"dwd":0.5},"msst":14.6,"m24":null}
+{"boia":"tordera","t":1798588800,"hs":0.6,"dir":108,"tp":3.1,"sst":15.1,"m":{"main":0.26,"ecmwf":0.3,"gfs":0.44,"dwd":0.3},"msst":15.3,"m24":null}
+{"boia":"begur","t":1798592400,"hs":0.94,"dir":4,"tp":5.3,"sst":14.6,"m":{"main":0.78,"ecmwf":0.8,"gfs":0.68,"dwd":0.78},"msst":14.4,"m24":null}
